@@ -4,6 +4,6 @@
 
 - EfDataAccess imace referencu ka Domenu
 - EfCommans imace referencu ka Aplikacionom sloju i EfDataAccess sloju,
-- Domenski sloj ne nezavistan i nema referencu ni prema kome 
+- Domenski sloj je nezavistan i nema referencu ni prema kome 
 - Aplikacioni sloj nema referencu ni prema kome
 - Aplikacije Web i Api Aplikacija imace reference prema Aplikacionom sloju, EfCommands sloju i EfDataAcces sloju
