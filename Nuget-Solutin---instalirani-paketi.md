@@ -6,4 +6,4 @@
 
 4.Microsoft.EntityFrameworkCore.SqlServer
 
-5.SwachBuckle.AspNetCore
+5.SwashBuckle.AspNetCore
